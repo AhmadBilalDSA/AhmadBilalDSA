@@ -38,7 +38,7 @@ Selected merged work:
 | `goldener-data/goldener` | [#475](https://github.com/goldener-data/goldener/pull/475) | Expose and restore selection-tool random state |
 | `FROWNINGdev/orm-lens` | [#332](https://github.com/FROWNINGdev/orm-lens/pull/332) | Ignore implicit id on the migrated side after RenameField |
 | `srpadmanabhuni/agentest` | [#264](https://github.com/srpadmanabhuni/agentest/pull/264) · [#267](https://github.com/srpadmanabhuni/agentest/pull/267) | Report unlabelled blind-test misses; offline Vercel AI SDK UIMessage import example |
-| `jeeem/chunk-reload` | [#193](https://github.com/jeeem/chunk-reload/pull/193) – [#196](https://github.com/jeeem/chunk-reload/pull/196) | React Router and SvelteKit recovery adapters, Service Worker guide, packed-tarball smoke test |
+| `jeeem/chunk-reload` | [#193](https://github.com/jeeem/chunk-reload/pull/193) – [#196](https://github.com/jeeem/chunk-reload/pull/196) | React Router recovery adapter, Service Worker guide, packed-tarball smoke test, version-polling e2e |
 | `cartiq-ai/cartiq-sdk-python` | [#32](https://github.com/cartiq-ai/cartiq-sdk-python/pull/32) · [#33](https://github.com/cartiq-ai/cartiq-sdk-python/pull/33) · [#34](https://github.com/cartiq-ai/cartiq-sdk-python/pull/34) · [#39](https://github.com/cartiq-ai/cartiq-sdk-python/pull/39) · [#42](https://github.com/cartiq-ai/cartiq-sdk-python/pull/42) · [#44](https://github.com/cartiq-ai/cartiq-sdk-python/pull/44) | Client input validation, async hook handling, redacted repr, Python 3.14 CI, AGENTS.md guide |
 | `lawkeep/lawkeep` | [#34](https://github.com/lawkeep/lawkeep/pull/34) · [#39](https://github.com/lawkeep/lawkeep/pull/39) | Suggest close law ids for `--law` typos; show timedelta inputs as plain durations |
 
