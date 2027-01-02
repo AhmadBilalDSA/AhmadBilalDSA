@@ -24,7 +24,7 @@ Also built: [repo-doctor](https://github.com/AhmadBilalDSA/repo-doctor), [ox-met
 
 ## Open source
 
-55 merged pull requests outside my own repositories, plus 22 open PRs under review. See [all authored PRs](https://github.com/pulls?q=is%3Apr+author%3AAhmadBilalDSA).
+56 merged pull requests outside my own repositories, plus 23 open PRs under review. See [all authored PRs](https://github.com/pulls?q=is%3Apr+author%3AAhmadBilalDSA).
 
 Selected merged work:
 
